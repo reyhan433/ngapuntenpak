@@ -1,0 +1,42 @@
+/* Styling global */
+.app-container {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* tengah horizontal */
+  justify-content: center; /* tengah vertikal */
+  min-height: 100vh;       /* full screen */
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center; /* tombol rata tengah */
+}
+
+/* Tombol (opsional kalau mau lebih keren) */
+.navbar button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #1976d2;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navbar button:hover {
+  background: #125aa3;
+}
+
+/* Konten Halaman */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;     
+  justify-content: center; 
+  text-align: center;      
+  max-width: 800px;
+}
